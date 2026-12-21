@@ -1031,6 +1031,17 @@ stop being curious.
         <span class="project-arrow">Explore →</span>
       </div>
     </div>
+    <div class="project-item reveal" data-project="cupid">
+  <span class="project-num">02</span>
+  <div class="project-info">
+    <h3 class="project-name">Project Cupid</h3>
+    <p class="project-desc">A personal ESP32 project I built for my girlfriend: an OLED and an 8×8 LED matrix on a battery-powered board, made to apply what I learned in class.</p>
+  </div>
+  <div class="project-meta">
+    <p class="project-type">Embedded system · Personal · 2026</p>
+    <span class="project-arrow">Explore →</span>
+  </div>
+</div>
     
     
 
@@ -1240,32 +1251,31 @@ stop being curious.
 },
 
     // ✏️ EDIT PROJECT 2 — Replace with your ESP32/Arduino project
-    esp32: {
-      label:    "Embedded Systems · 2024",
-      title:    "ESP32 Smart Sensor System",
-      tagline:  "Intelligent sensor system built with ESP32 and Python for real-time monitoring.",
-      role:     "Hardware & Software Engineer",
-      year:     "2024",
-      type:     "Personal Project",
-      status:   "Active ✦",
-      overview: "Built an ESP32-based monitoring system that reads sensor data and transmits it wirelessly for analysis. The project combined hardware design, embedded C++ programming, and Python data processing to create a practical IoT solution.",
-      responsibilities: [
-        "Programmed the ESP32 microcontroller in C++ for sensor reading",
-        "Designed the circuit layout and wired all hardware components",
-        "Wrote a Python script to receive, parse, and log sensor data",
-        "Implemented wireless data transmission via Wi-Fi and serial",
-        "Tested and debugged the full system under different conditions",
-      ],
-      stack: ["ESP32", "Arduino IDE", "C++", "Python", "IoT", "Serial Communication"],
-      links: [
-        { label: "View Project",  href: "#", primary: true },
-      ],
-      images: [
-        { src: "", caption: "Circuit Assembly" },
-        { src: "", caption: "Sensor Wiring Setup" },
-        { src: "", caption: "Python Data Output" },
-      ],
-    },
+    cupid: {
+  label:    "Embedded Systems · 2026",
+  title:    "Project Cupid",
+  tagline:  "A personal project built for my girlfriend, so she has something to look at when she's tired.",
+  role:     "Designer & Builder",
+  year:     "2026",
+  type:     "Personal Project",
+  status:   "Completed ✦",
+  overview: "Project Cupid is a personal project I made for my girlfriend. When she's tired, she can look at what I built for her. It is also my way of applying what I learned in my engineering classes. An ESP32 drives two displays: an I²C OLED and an 8×8 MAX7219 LED matrix. The whole system runs on a 6 V battery pack (4 AA cells in series) with a regulated 5 V supply on a custom main board.",
+  responsibilities: [
+    "Planned the system and drew the connection diagram before building anything",
+    "Designed the power supply: 4 cells in series (6 V) regulated down to 5 V for the ESP32 and the LED matrix, with the OLED powered from the ESP32 3.3 V pin",
+    "Connected the OLED over I²C (GPIO 21 SDA, GPIO 22 SCL) and the LED matrix over GPIO 23 DIN, GPIO 18 CLK, and GPIO 5 CS",
+    "Tied all grounds to one common PCB ground, and planned a 3.3 V → 5 V buffer on the matrix signal lines",
+    "Wrote and simulated the code, then tested it on the real hardware",
+  ],
+  stack: ["ESP32", "C++", "Arduino IDE", "I²C OLED", "MAX7219", "Buck Converter", "Circuit Design"],
+  links: [],
+  images: [
+    { src: "project2diagram.png",       caption: "1 · Idealization — Concept & Connection Diagram" },
+    { src: "p2simu.png", caption: "2 · Code Simulation" },
+    { src: "project2.1.jpg",   caption: "3 · Hardware Build" },
+    { src: "box.jpg",      caption: "4 · Finalization — Finished Project" },
+  ],
+},
 
     // ✏️ EDIT PROJECT 3 — Replace with your internship or another project
     intern: {
